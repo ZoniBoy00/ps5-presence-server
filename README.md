@@ -9,8 +9,9 @@ Tested on a PS5 with firmware 14.40. Other firmware versions have not been tried
 
 ## Use
 
-1. [Build](#building) the payload.
-2. Start `ps5-presence-server.elf` after the jailbreak: add it to Payload Manager's
+1. Download `ps5-presence-server.elf` from the
+   [latest release](https://github.com/ZoniBoy00/ps5-presence-server/releases/latest).
+2. Start it after the jailbreak: add it to Payload Manager's
    autoload list, after kstuff, or send it to port 9021.
 3. Enter the console's IP address in ps5-presence and keep port 8000.
 
